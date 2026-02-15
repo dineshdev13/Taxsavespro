@@ -1,0 +1,8 @@
+{
+  "name": "TaxSavings Pro",
+  "description": "A comprehensive financial dashboard and tax optimization suite with AI-powered insights, transaction tracking, and portfolio management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
